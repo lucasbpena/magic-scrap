@@ -14,10 +14,13 @@ A second track starts from an EDHREC CSV instead of the deck note:
 |---|---|
 | `04_csv-prices` | Price every card of an EDHREC CSV on all three shops |
 | `05_synergy-analysis` | Notebooks: synergy vs. price, best deck per budget cut (R$200 built on the precon), mana curve/colors check |
+| `06_deck-options` | Complete, playable deck options per budget (lands, colors, roles, tribe, curve), saved into the deckbuilder |
 
 Each stage's own `CONTEXT.md` holds its inputs, outputs, and check.
 
-Factory (stable, every run): `_shared/scraper.py`, `_shared/card_names_pt.json`, `_shared/stores-and-schemas.md`
+Beside the pipeline, [app/](app/CONTEXT.md) is a Commander deckbuilder (`app/start.sh`) that reads the same Scryfall card DB and shows Stage 04's LGS prices next to each card.
+
+Factory (stable, every run): `_shared/scraper.py`, `_shared/scryfall.py`, `_shared/card_names_pt.json`, `_shared/stores-and-schemas.md`
 Product (new each run): each stage's `output/` (and the updated Obsidian note in Stage 03)
 
 Status is whatever exists: a stage is complete when its `output/` holds an artifact and any `check.md` there says `pass`.

@@ -5,6 +5,7 @@ One job: search every card of an EDHREC CSV export (e.g. `edh-sidar.csv`, made b
 ## Inputs
 - Working (this run): an EDHREC CSV at the workspace root, e.g. `edh-sidar.csv` (columns from `_shared/edhrec.py`; `name_pt` is used as the fallback query)
 - Reference (every run): `../../_shared/scraper.py`
+- Reference (every run): `../../_shared/scryfall.py` (card fields; run `uv run _shared/scryfall.py sync` once so lookups are local)
 - Reference (every run): `../../_shared/stores-and-schemas.md`
 
 Do NOT load: the per-shop JSON caches in `output/` into context (they hold every printing).
@@ -20,9 +21,9 @@ Do NOT load: the per-shop JSON caches in `output/` into context (they hold every
 3. Rerun step 2 until no card is `blocked` or `error` (or accept the remainder).
 
 ## Outputs
-- `<csv-stem>-prices.csv` -> `output/`: the input columns plus Scryfall `type_line, cmc, mana_cost, color_identity, produced_mana`, `best_price, best_store, best_url` (cheapest in-stock listing across shops, R$ as a float) and per shop `<store>_status, <store>_price, <store>_stock, <store>_url`.
+- `<csv-stem>-prices.csv` -> `output/`: the input columns plus Scryfall `type_line, cmc, mana_cost, color_identity, produced_mana, oracle_text, power, toughness, rarity, scryfall_id, image_url` (Scryfall notation kept, e.g. `{1}{W}{U}{B}`, `{T}: Add {C}{C}.`), `best_price, best_store, best_url` (cheapest in-stock listing across shops, R$ as a float) and per shop `<store>_status, <store>_price, <store>_stock, <store>_url`.
 - `<csv-stem>.<store>.json` -> `output/`: raw `search_store` results per shop (resume cache).
-- `<csv-stem>.scryfall.json` -> `output/`: name -> Scryfall fields cache.
+- Card fields come from `data/scryfall.sqlite`; the older `<csv-stem>.scryfall.json` caches in `output/` are no longer read or written.
 
 ## Check
 Count rows per `<store>_status` in the priced CSV; report cards still `blocked`/`error` and how many have a `best_price`. Write `output/check.md` with first line `pass` (or `fail: <why>`).

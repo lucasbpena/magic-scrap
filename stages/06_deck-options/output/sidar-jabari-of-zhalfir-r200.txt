@@ -1,0 +1,108 @@
+// Commander
+1 Sidar Jabari of Zhalfir
+
+// Knights
+1 Dauntless Bodyguard
+1 Forsworn Paladin
+1 Foulmire Knight // Profane Insight
+1 Blacklance Paragon
+1 Corpse Knight
+1 Knight of Dusk's Shadow
+1 Marshal of Zhalfir
+1 Order of Midnight // Alter Fate
+1 Smitten Swordmaster // Curry Favor
+1 Syr Vondam, Sunstar Exemplar
+1 Westfold Rider
+1 Wintermoor Commander
+1 Worthy Knight
+1 Acclaimed Contender
+1 Benalish Marshal
+1 Breathless Knight
+1 Haakon, Stromgald Scourge
+1 Liliana's Standard Bearer
+1 Midnight Reaper
+1 Murderous Rider // Swift End
+1 Silverblade Paladin
+1 Xerex Strobe-Knight
+1 Aryel, Knight of Windgrace
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light
+1 Haytham Kenway
+1 Josu Vess, Lich Knight
+1 Kwende, Pride of Femeref
+1 Thistledown Liege
+1 Valiant Knight
+1 Arvad the Cursed
+1 Ethersworn Adjudicator
+1 Knights of the Black Rose
+1 Locthwain Lancer
+1 Syr Konrad, the Grim
+1 Vona, Butcher of Magan
+
+// Board Wipes
+1 Fell the Mighty
+1 Promise of Loyalty
+1 Time Wipe
+
+// Removal
+1 Path to Exile
+1 Despark
+1 Invasion of New Capenna // Holy Frazzle-Cannon
+1 Crib Swap
+1 Void Rend
+1 Return to Dust
+
+// Ramp
+1 Wayfarer's Bauble
+1 Arcane Signet
+1 Azorius Signet
+1 Mind Stone
+1 Orzhov Signet
+1 Talisman of Hierarchy
+1 Talisman of Progress
+1 Commander's Sphere
+
+// Card Draw
+1 Painful Truths
+1 Read the Bones
+1 Distant Melody
+
+// Counterspells
+1 An Offer You Can't Refuse
+1 Negate
+
+// Protection
+1 Etchings of the Chosen
+
+// Synergy
+1 Pull from Tomorrow
+1 Maul of the Skyclaves
+1 Sigiled Sword of Valeron
+1 The Circle of Loyalty
+
+// Lands
+1 Arcane Sanctum
+1 Choked Estuary
+1 Command Tower
+1 Contaminated Landscape
+1 Evolving Wilds
+1 Exotic Orchard
+1 Glacial Fortress
+1 Myriad Landscape
+1 Path of Ancestry
+1 Port Town
+1 Prairie Stream
+1 Rogue's Passage
+1 Secluded Courtyard
+1 Shineshadow Snarl
+1 Sunken Hollow
+1 Temple of Deceit
+1 Temple of Enlightenment
+1 Temple of Silence
+1 Temple of the False God
+1 Terramorphic Expanse
+1 Thriving Heath
+1 Thriving Isle
+1 Thriving Moor
+1 Unclaimed Territory
+7 Plains
+6 Swamp

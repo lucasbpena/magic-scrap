@@ -14,6 +14,9 @@ merged with `--build-only`:
     wait
     uv run stages/04_csv-prices/csv_prices.py edh-sidar.csv --build-only
 
+Card fields (type line, mana cost in Scryfall notation, oracle text, image URL...) come from the local
+card DB built by `_shared/scryfall.py`.
+
 Output: `output/<csv-stem>-prices.csv` = the input columns plus, per shop,
 `<store>_status, <store>_price, <store>_stock, <store>_url`, and the overall
 `best_price, best_store, best_url` (cheapest in-stock listing across shops).
@@ -27,13 +30,12 @@ import sys
 import time
 from pathlib import Path
 from typing import Any
-from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from _shared.edhrec import SCRYFALL_COLLECTION_URL, USER_AGENT  # noqa: E402
+from _shared import scryfall  # noqa: E402
 from _shared.scraper import STORES, search_store  # noqa: E402
 
 STAGE_DIR = Path(__file__).resolve().parent
@@ -110,47 +112,45 @@ def summarize(result: dict[str, Any] | None) -> dict[str, Any]:
     }
 
 
-SCRYFALL_FIELDS = ("type_line", "cmc", "mana_cost", "color_identity", "produced_mana")
+SCRYFALL_FIELDS = (
+    "type_line", "cmc", "mana_cost", "color_identity", "produced_mana",
+    "oracle_text", "power", "toughness", "rarity", "scryfall_id", "image_url",
+)
 
 
-def _scryfall_fields(card: dict[str, Any]) -> dict[str, str]:
-    """Flatten the Scryfall fields the analysis needs (front face for mana_cost of split/DFC cards)."""
-    faces = card.get("card_faces") or [{}]
+def _scryfall_fields(row: Any) -> dict[str, str]:
+    """Flatten a card DB row: Scryfall notation kept ({2}{W}, {T}); mana_cost is the front face for DFCs."""
     return {
-        "type_line": card.get("type_line") or faces[0].get("type_line", ""),
-        "cmc": str(card.get("cmc", "")),
-        "mana_cost": card.get("mana_cost") or faces[0].get("mana_cost", ""),
-        "color_identity": "".join(card.get("color_identity", [])),
-        "produced_mana": "".join(card.get("produced_mana", [])),
+        "type_line": row["type_line"] or "",
+        "cmc": "" if row["cmc"] is None else str(float(row["cmc"])),
+        "mana_cost": row["mana_cost"] or "",
+        # Alphabetical, as Scryfall's arrays (and earlier runs of this stage) list them.
+        "color_identity": "".join(sorted(row["color_identity"] or "")),
+        "produced_mana": "".join(sorted(row["produced_mana"] or "")),
+        "oracle_text": row["oracle_text"] or "",
+        "power": row["power"] or "",
+        "toughness": row["toughness"] or "",
+        "rarity": row["rarity"] or "",
+        "scryfall_id": row["id"],
+        "image_url": scryfall.image_url(row, 0, "normal"),
     }
 
 
-def fetch_scryfall(cards: list[dict[str, str]], csv_path: Path) -> dict[str, dict[str, str]]:
-    """Card name -> SCRYFALL_FIELDS, cached in `output/<stem>.scryfall.json`."""
-    out = OUTPUT_DIR / f"{csv_path.stem}.scryfall.json"
-    cache: dict[str, Any] = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
-    # Older caches stored only the type_line string; refetch those.
-    missing = list(dict.fromkeys(c["name"] for c in cards if not isinstance(cache.get(c["name"]), dict)))
-    headers = {"Content-Type": "application/json", "Accept": "application/json", "User-Agent": USER_AGENT}
+def fetch_scryfall(cards: list[dict[str, str]]) -> dict[str, dict[str, str]]:
+    """Card name -> SCRYFALL_FIELDS from the local card DB (`data/scryfall.sqlite`).
+
+    Cards missing from the DB are fetched from the Scryfall API and stored in full; run
+    `uv run _shared/scryfall.py sync` once to load every card from the bulk file instead.
+    """
+    conn = scryfall.connect()
     try:
-        for i in range(0, len(missing), 75):
-            chunk = missing[i : i + 75]
-            payload = json.dumps({"identifiers": [{"name": n} for n in chunk]}).encode("utf-8")
-            with urlopen(Request(SCRYFALL_COLLECTION_URL, data=payload, headers=headers), timeout=30) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            by_name = {}
-            for card in data.get("data", []):
-                by_name[card["name"].lower()] = by_name[card["name"].split(" // ", 1)[0].lower()] = _scryfall_fields(card)
-            for name in chunk:
-                hit = by_name.get(name.lower(), by_name.get(search_name(name).lower()))
-                if hit:
-                    cache[name] = hit
-            time.sleep(0.1)
+        rows = scryfall.resolve_names(conn, [c["name"] for c in cards])
     except OSError as exc:
         print(f"Scryfall lookup failed ({exc}); card fields left blank for some cards", file=sys.stderr)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
-    return {k: v for k, v in cache.items() if isinstance(v, dict)}
+        rows = {}
+    finally:
+        conn.close()
+    return {name: _scryfall_fields(row) for name, row in rows.items()}
 
 
 def build_csv(cards: list[dict[str, str]], csv_path: Path, store_keys: list[str]) -> Path:
@@ -158,7 +158,7 @@ def build_csv(cards: list[dict[str, str]], csv_path: Path, store_keys: list[str]
         key: json.loads(p.read_text(encoding="utf-8")) if (p := cache_path(csv_path, key)).exists() else {}
         for key in store_keys
     }
-    scryfall = fetch_scryfall(cards, csv_path)
+    card_fields = fetch_scryfall(cards)
     base_fields = list(cards[0].keys()) if cards else []
     store_fields = [f"{key}_{col}" for key in store_keys for col in ("status", "price", "stock", "url")]
     fields = base_fields + list(SCRYFALL_FIELDS) + ["best_price", "best_store", "best_url"] + store_fields
@@ -171,7 +171,7 @@ def build_csv(cards: list[dict[str, str]], csv_path: Path, store_keys: list[str]
         writer.writeheader()
         for card in cards:
             row: dict[str, Any] = dict(card)
-            row.update(scryfall.get(card["name"], dict.fromkeys(SCRYFALL_FIELDS, "")))
+            row.update(card_fields.get(card["name"].strip(), dict.fromkeys(SCRYFALL_FIELDS, "")))
             best: tuple[float, str, str] | None = None
             for key in store_keys:
                 info = summarize(caches[key].get(card_key(card)))

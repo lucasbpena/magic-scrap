@@ -15,12 +15,17 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlparse
 from urllib.request import Request, urlopen
 
+try:
+    from _shared import scryfall
+except ImportError:  # run as a script: uv run _shared/edhrec.py
+    import scryfall  # type: ignore[no-redef]
+
 EDHREC_BASE = "https://edhrec.com"
 EDHREC_JSON_BASE = "https://json.edhrec.com/pages"
-SCRYFALL_COLLECTION_URL = "https://api.scryfall.com/cards/collection"
-SCRYFALL_SEARCH_URL = "https://api.scryfall.com/cards/search"
+SCRYFALL_COLLECTION_URL = scryfall.COLLECTION_URL
+SCRYFALL_SEARCH_URL = scryfall.SEARCH_URL
 PT_NAMES_PATH = Path(__file__).with_name("card_names_pt.json")
-USER_AGENT = "magic-scrap/1.0 (https://github.com/local/magic-scrap)"
+USER_AGENT = scryfall.USER_AGENT
 
 CSV_FIELDS = (
     "name",
@@ -276,22 +281,21 @@ def _load_local_pt_lookup() -> dict[str, dict[str, str]]:
 
 
 def _scryfall_collection(names: list[str], timeout_sec: int) -> dict[str, dict[str, str]]:
+    """Name (lowercase) -> {scryfall_url, oracle_id}, via the local card DB (`_shared/scryfall.py`).
+
+    Cards not cached yet are fetched from Scryfall's /cards/collection endpoint and stored in full
+    (oracle text, mana cost, faces, images, prices), so the deckbuilder and later runs reuse them.
+    """
+    conn = scryfall.connect()
+    try:
+        rows = scryfall.resolve_names(conn, names, fetch_missing=True, fuzzy=False)
+    finally:
+        conn.close()
     found: dict[str, dict[str, str]] = {}
-    headers = {"Content-Type": "application/json", "Accept": "application/json", "User-Agent": USER_AGENT}
-    for i in range(0, len(names), 75):
-        chunk = names[i : i + 75]
-        payload = json.dumps({"identifiers": [{"name": n} for n in chunk]}).encode("utf-8")
-        req = Request(SCRYFALL_COLLECTION_URL, data=payload, headers=headers)
-        with urlopen(req, timeout=timeout_sec) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        for card in data.get("data", []):
-            uri = (card.get("scryfall_uri") or "").split("?")[0]
-            info = {"scryfall_url": uri, "oracle_id": card.get("oracle_id", "")}
-            found[card["name"].lower()] = info
-            if " // " in card["name"]:
-                found[card["name"].split(" // ", 1)[0].lower()] = info
-        if i + 75 < len(names):
-            time.sleep(0.1)
+    for name, row in rows.items():
+        info = {"scryfall_url": row["scryfall_uri"], "oracle_id": row["oracle_id"]}
+        found[name.lower()] = info
+        found.setdefault(row["name"].lower(), info)
     return found
 
 

@@ -1,0 +1,121 @@
+// Commander
+1 Sidar Jabari of Zhalfir
+
+// Knights
+1 Dauntless Bodyguard
+1 Foulmire Knight // Profane Insight
+1 Knight of the Ebon Legion
+1 Ayara's Oathsworn
+1 Corpse Knight
+1 Knight of Dusk's Shadow
+1 Knight of the White Orchid
+1 Marshal of Zhalfir
+1 Order of Midnight // Alter Fate
+1 Smitten Swordmaster // Curry Favor
+1 Westfold Rider
+1 Wintermoor Commander
+1 Worthy Knight
+1 Acclaimed Contender
+1 Adeline, Resplendent Cathar
+1 Breathless Knight
+1 Exsanguinator Cavalry
+1 Guardian of Faith
+1 Haakon, Stromgald Scourge
+1 Knight Exemplar
+1 Midnight Reaper
+1 Murderous Rider // Swift End
+1 Silverblade Paladin
+1 Aryel, Knight of Windgrace
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light
+1 Haytham Kenway
+1 Hero of Bladehold
+1 Kinsbaile Cavalier
+1 Valiant Knight
+1 Vodalian Wave-Knight
+1 Ethersworn Adjudicator
+1 Locthwain Lancer
+1 Syr Konrad, the Grim
+1 Vona, Butcher of Magan
+1 Elenda and Azor
+1 Summon: Primal Odin
+
+// Creatures
+1 Wonder
+
+// Board Wipes
+1 Promise of Loyalty
+1 Time Wipe
+
+// Removal
+1 Path to Exile
+1 Swords to Plowshares
+1 Despark
+1 Invasion of New Phyrexia // Teferi Akosa of Zhalfir
+1 Anguished Unmaking
+1 Void Rend
+1 Return to Dust
+
+// Ramp
+1 Arcane Signet
+1 Fellwar Stone
+1 Orzhov Signet
+1 Talisman of Dominance
+1 Talisman of Hierarchy
+1 Talisman of Progress
+1 Commander's Sphere
+1 Patchwork Banner
+
+// Card Draw
+1 Distant Melody
+1 Kindred Discovery
+1 Vanquisher's Banner
+
+// Tutors
+1 Buried Alive
+
+// Protection
+1 Unbreakable Formation
+
+// Synergy
+1 Conjurer's Mantle
+1 Herald's Horn
+1 The Circle of Loyalty
+
+// Lands
+1 Adarkar Wastes
+1 Arcane Sanctum
+1 Bojuka Bog
+1 Caves of Koilos
+1 Choked Estuary
+1 Command Tower
+1 Contaminated Landscape
+1 Deserted Beach
+1 Drowned Catacomb
+1 Evolving Wilds
+1 Exotic Orchard
+1 Fetid Heath
+1 Glacial Fortress
+1 Godless Shrine
+1 Hallowed Fountain
+1 Isolated Chapel
+1 Myriad Landscape
+1 Path of Ancestry
+1 Port Town
+1 Prairie Stream
+1 Rogue's Passage
+1 Secluded Courtyard
+1 Shattered Sanctum
+1 Shineshadow Snarl
+1 Shipwreck Marsh
+1 Sunken Hollow
+1 Temple of Deceit
+1 Temple of Enlightenment
+1 Temple of Silence
+1 Temple of the False God
+1 Terramorphic Expanse
+1 Thriving Heath
+1 Thriving Isle
+1 Thriving Moor
+1 Unclaimed Territory
+1 Underground River
+1 Watery Grave
