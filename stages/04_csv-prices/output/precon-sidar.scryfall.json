@@ -1,0 +1,590 @@
+{
+  "Sidar Jabari of Zhalfir": {
+    "type_line": "Legendary Creature — Human Knight",
+    "cmc": "4.0",
+    "mana_cost": "{1}{W}{U}{B}",
+    "color_identity": "BUW",
+    "produced_mana": ""
+  },
+  "Acclaimed Contender": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "3.0",
+    "mana_cost": "{2}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Adeline, Resplendent Cathar": {
+    "type_line": "Legendary Creature — Human Knight",
+    "cmc": "3.0",
+    "mana_cost": "{1}{W}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Arvad the Cursed": {
+    "type_line": "Legendary Creature — Vampire Knight",
+    "cmc": "5.0",
+    "mana_cost": "{3}{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Aryel, Knight of Windgrace": {
+    "type_line": "Legendary Creature — Human Knight",
+    "cmc": "4.0",
+    "mana_cost": "{2}{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Corpse Knight": {
+    "type_line": "Creature — Zombie Knight",
+    "cmc": "2.0",
+    "mana_cost": "{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Elenda and Azor": {
+    "type_line": "Legendary Creature — Vampire Knight Sphinx",
+    "cmc": "6.0",
+    "mana_cost": "{3}{W}{U}{B}",
+    "color_identity": "BUW",
+    "produced_mana": ""
+  },
+  "Ethersworn Adjudicator": {
+    "type_line": "Artifact Creature — Vedalken Knight",
+    "cmc": "5.0",
+    "mana_cost": "{4}{U}",
+    "color_identity": "BUW",
+    "produced_mana": ""
+  },
+  "Exsanguinator Cavalry": {
+    "type_line": "Creature — Vampire Knight",
+    "cmc": "3.0",
+    "mana_cost": "{2}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Foulmire Knight": {
+    "type_line": "Creature — Zombie Knight // Instant — Adventure",
+    "cmc": "1.0",
+    "mana_cost": "{B} // {2}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Haakon, Stromgald Scourge": {
+    "type_line": "Legendary Creature — Zombie Knight",
+    "cmc": "3.0",
+    "mana_cost": "{1}{B}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Herald of Hoofbeats": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "4.0",
+    "mana_cost": "{3}{U}",
+    "color_identity": "U",
+    "produced_mana": ""
+  },
+  "Hero of Bladehold": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "4.0",
+    "mana_cost": "{2}{W}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Josu Vess, Lich Knight": {
+    "type_line": "Legendary Creature — Zombie Knight",
+    "cmc": "4.0",
+    "mana_cost": "{2}{B}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Knight Exemplar": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "3.0",
+    "mana_cost": "{1}{W}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Knight of the Last Breath": {
+    "type_line": "Creature — Giant Knight",
+    "cmc": "7.0",
+    "mana_cost": "{5}{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Knight of the White Orchid": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "2.0",
+    "mana_cost": "{W}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Knights of the Black Rose": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "5.0",
+    "mana_cost": "{3}{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Liliana's Standard Bearer": {
+    "type_line": "Creature — Zombie Knight",
+    "cmc": "3.0",
+    "mana_cost": "{2}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Locthwain Lancer": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "5.0",
+    "mana_cost": "{4}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Midnight Reaper": {
+    "type_line": "Creature — Zombie Knight",
+    "cmc": "3.0",
+    "mana_cost": "{2}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Murderous Rider": {
+    "type_line": "Creature — Zombie Knight // Instant — Adventure",
+    "cmc": "3.0",
+    "mana_cost": "{1}{B}{B} // {1}{B}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Order of Midnight": {
+    "type_line": "Creature — Human Knight // Sorcery — Adventure",
+    "cmc": "2.0",
+    "mana_cost": "{1}{B} // {1}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Silverwing Squadron": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "6.0",
+    "mana_cost": "{5}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Smitten Swordmaster": {
+    "type_line": "Creature — Human Knight // Sorcery — Adventure",
+    "cmc": "2.0",
+    "mana_cost": "{1}{B} // {B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Syr Elenora, the Discerning": {
+    "type_line": "Legendary Creature — Human Knight",
+    "cmc": "5.0",
+    "mana_cost": "{3}{U}{U}",
+    "color_identity": "U",
+    "produced_mana": ""
+  },
+  "Syr Konrad, the Grim": {
+    "type_line": "Legendary Creature — Human Knight",
+    "cmc": "5.0",
+    "mana_cost": "{3}{B}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Valiant Knight": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "4.0",
+    "mana_cost": "{3}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Vodalian Wave-Knight": {
+    "type_line": "Creature — Merfolk Knight",
+    "cmc": "4.0",
+    "mana_cost": "{2}{W}{U}",
+    "color_identity": "UW",
+    "produced_mana": ""
+  },
+  "Vona, Butcher of Magan": {
+    "type_line": "Legendary Creature — Vampire Knight",
+    "cmc": "5.0",
+    "mana_cost": "{3}{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Wintermoor Commander": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "2.0",
+    "mana_cost": "{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Worthy Knight": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "2.0",
+    "mana_cost": "{1}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Xerex Strobe-Knight": {
+    "type_line": "Creature — Human Knight",
+    "cmc": "3.0",
+    "mana_cost": "{2}{U}",
+    "color_identity": "U",
+    "produced_mana": ""
+  },
+  "Despark": {
+    "type_line": "Instant",
+    "cmc": "2.0",
+    "mana_cost": "{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Path to Exile": {
+    "type_line": "Instant",
+    "cmc": "1.0",
+    "mana_cost": "{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Pull from Tomorrow": {
+    "type_line": "Instant",
+    "cmc": "2.0",
+    "mana_cost": "{X}{U}{U}",
+    "color_identity": "U",
+    "produced_mana": ""
+  },
+  "Return to Dust": {
+    "type_line": "Instant",
+    "cmc": "4.0",
+    "mana_cost": "{2}{W}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Swords to Plowshares": {
+    "type_line": "Instant",
+    "cmc": "1.0",
+    "mana_cost": "{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Unbreakable Formation": {
+    "type_line": "Instant",
+    "cmc": "3.0",
+    "mana_cost": "{2}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Distant Melody": {
+    "type_line": "Sorcery",
+    "cmc": "4.0",
+    "mana_cost": "{3}{U}",
+    "color_identity": "U",
+    "produced_mana": ""
+  },
+  "Fell the Mighty": {
+    "type_line": "Sorcery",
+    "cmc": "5.0",
+    "mana_cost": "{4}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Painful Truths": {
+    "type_line": "Sorcery",
+    "cmc": "3.0",
+    "mana_cost": "{2}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Path of the Enigma": {
+    "type_line": "Sorcery",
+    "cmc": "5.0",
+    "mana_cost": "{4}{U}",
+    "color_identity": "U",
+    "produced_mana": ""
+  },
+  "Promise of Loyalty": {
+    "type_line": "Sorcery",
+    "cmc": "5.0",
+    "mana_cost": "{4}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Read the Bones": {
+    "type_line": "Sorcery",
+    "cmc": "3.0",
+    "mana_cost": "{2}{B}",
+    "color_identity": "B",
+    "produced_mana": ""
+  },
+  "Time Wipe": {
+    "type_line": "Sorcery",
+    "cmc": "5.0",
+    "mana_cost": "{2}{W}{W}{U}",
+    "color_identity": "UW",
+    "produced_mana": ""
+  },
+  "Arcane Signet": {
+    "type_line": "Artifact",
+    "cmc": "2.0",
+    "mana_cost": "{2}",
+    "color_identity": "",
+    "produced_mana": "BGRUW"
+  },
+  "Commander's Sphere": {
+    "type_line": "Artifact",
+    "cmc": "3.0",
+    "mana_cost": "{3}",
+    "color_identity": "",
+    "produced_mana": "BGRUW"
+  },
+  "Conjurer's Mantle": {
+    "type_line": "Artifact — Equipment",
+    "cmc": "2.0",
+    "mana_cost": "{1}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Fellwar Stone": {
+    "type_line": "Artifact",
+    "cmc": "2.0",
+    "mana_cost": "{2}",
+    "color_identity": "",
+    "produced_mana": "BGRUW"
+  },
+  "Fractured Powerstone": {
+    "type_line": "Artifact",
+    "cmc": "2.0",
+    "mana_cost": "{2}",
+    "color_identity": "",
+    "produced_mana": "C"
+  },
+  "Herald's Horn": {
+    "type_line": "Artifact",
+    "cmc": "3.0",
+    "mana_cost": "{3}",
+    "color_identity": "",
+    "produced_mana": ""
+  },
+  "Ichor Elixir": {
+    "type_line": "Artifact",
+    "cmc": "4.0",
+    "mana_cost": "{4}",
+    "color_identity": "",
+    "produced_mana": "C"
+  },
+  "Maul of the Skyclaves": {
+    "type_line": "Artifact — Equipment",
+    "cmc": "3.0",
+    "mana_cost": "{2}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Mind Stone": {
+    "type_line": "Artifact",
+    "cmc": "2.0",
+    "mana_cost": "{2}",
+    "color_identity": "",
+    "produced_mana": "C"
+  },
+  "Orzhov Signet": {
+    "type_line": "Artifact",
+    "cmc": "2.0",
+    "mana_cost": "{2}",
+    "color_identity": "BW",
+    "produced_mana": "BW"
+  },
+  "Sigiled Sword of Valeron": {
+    "type_line": "Artifact — Equipment",
+    "cmc": "3.0",
+    "mana_cost": "{3}",
+    "color_identity": "",
+    "produced_mana": ""
+  },
+  "Sol Ring": {
+    "type_line": "Artifact",
+    "cmc": "1.0",
+    "mana_cost": "{1}",
+    "color_identity": "",
+    "produced_mana": "C"
+  },
+  "Vanquisher's Banner": {
+    "type_line": "Artifact",
+    "cmc": "5.0",
+    "mana_cost": "{5}",
+    "color_identity": "",
+    "produced_mana": ""
+  },
+  "Chivalric Alliance": {
+    "type_line": "Enchantment",
+    "cmc": "2.0",
+    "mana_cost": "{1}{W}",
+    "color_identity": "W",
+    "produced_mana": ""
+  },
+  "Knights' Charge": {
+    "type_line": "Enchantment",
+    "cmc": "3.0",
+    "mana_cost": "{1}{W}{B}",
+    "color_identity": "BW",
+    "produced_mana": ""
+  },
+  "Arcane Sanctum": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "BUW",
+    "produced_mana": "BUW"
+  },
+  "Bojuka Bog": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "B",
+    "produced_mana": "B"
+  },
+  "Choked Estuary": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "BU",
+    "produced_mana": "BU"
+  },
+  "Command Tower": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "",
+    "produced_mana": "BGRUW"
+  },
+  "Evolving Wilds": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "",
+    "produced_mana": ""
+  },
+  "Exotic Orchard": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "",
+    "produced_mana": "BGRUW"
+  },
+  "Island": {
+    "type_line": "Basic Land — Island",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "U",
+    "produced_mana": "U"
+  },
+  "Myriad Landscape": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "",
+    "produced_mana": "C"
+  },
+  "Path of Ancestry": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "",
+    "produced_mana": "BGRUW"
+  },
+  "Plains": {
+    "type_line": "Basic Land — Plains",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "W",
+    "produced_mana": "W"
+  },
+  "Port Town": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "UW",
+    "produced_mana": "UW"
+  },
+  "Prairie Stream": {
+    "type_line": "Land — Plains Island",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "UW",
+    "produced_mana": "UW"
+  },
+  "Shineshadow Snarl": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "BW",
+    "produced_mana": "BW"
+  },
+  "Sunken Hollow": {
+    "type_line": "Land — Island Swamp",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "BU",
+    "produced_mana": "BU"
+  },
+  "Swamp": {
+    "type_line": "Basic Land — Swamp",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "B",
+    "produced_mana": "B"
+  },
+  "Temple of Deceit": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "BU",
+    "produced_mana": "BU"
+  },
+  "Temple of Enlightenment": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "UW",
+    "produced_mana": "UW"
+  },
+  "Temple of Silence": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "BW",
+    "produced_mana": "BW"
+  },
+  "Temple of the False God": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "",
+    "produced_mana": "C"
+  },
+  "Terramorphic Expanse": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "",
+    "produced_mana": ""
+  },
+  "Thriving Heath": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "W",
+    "produced_mana": "BGRUW"
+  },
+  "Thriving Isle": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "U",
+    "produced_mana": "BGRUW"
+  },
+  "Thriving Moor": {
+    "type_line": "Land",
+    "cmc": "0.0",
+    "mana_cost": "",
+    "color_identity": "B",
+    "produced_mana": "BGRUW"
+  }
+}

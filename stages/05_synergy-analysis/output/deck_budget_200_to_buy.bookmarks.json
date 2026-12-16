@@ -1,0 +1,820 @@
+{
+   "checksum": "8c15634eeb939e33620f864013fd1861",
+   "roots": {
+      "bookmark_bar": {
+         "children": [
+            {
+               "children": [
+                  {
+                     "children": [
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "480b9673-3c2f-4eec-bd4e-49462bc495ea",
+                           "id": "7",
+                           "name": "01. Haakon, Stromgald Scourge — R$ 2,00 (acc. R$ 2,00) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxijsomQ1dw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "900cbf07-8057-4ff7-87c0-b6467e693f44",
+                           "id": "8",
+                           "name": "02. Marshal of Zhalfir — R$ 1,25 (acc. R$ 3,25) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi3so2UDd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "22e1ce40-7484-44e0-8072-d70976217e6b",
+                           "id": "9",
+                           "name": "04. Wintermoor Commander — R$ 0,75 (acc. R$ 5,99) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7gqWgBd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "904d444c-7580-4134-9435-de8b97fd9721",
+                           "id": "10",
+                           "name": "06. Acclaimed Contender — R$ 1,25 (acc. R$ 9,23) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7homkNd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "4144f191-4b44-4e0f-a6da-631854b817e3",
+                           "id": "11",
+                           "name": "09. Aryel, Knight of Windgrace — R$ 1,25 (acc. R$ 14,95) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_toWoAd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "5097242a-d296-4519-b914-4d56d0260978",
+                           "id": "12",
+                           "name": "17. Distant Melody — R$ 6,00 (acc. R$ 40,29) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxinhp2U1dw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "8f91b1a1-5a40-471b-85ad-6faf9fb59330",
+                           "id": "13",
+                           "name": "27. Order of Midnight — R$ 0,65 (acc. R$ 72,06) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7gqWkMd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "c563cecc-606c-43ef-9c48-fb226d63f250",
+                           "id": "14",
+                           "name": "28. Dauntless Bodyguard — R$ 1,25 (acc. R$ 73,31) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_toGoAd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "61b34ead-9b13-4592-8585-0eb4b5874ce9",
+                           "id": "15",
+                           "name": "32. Silverblade Paladin — R$ 2,25 (acc. R$ 81,05) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxinhoGkNd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "60230ade-4abb-4890-afb5-0a62810c0169",
+                           "id": "16",
+                           "name": "35. Xerex Strobe-Knight — R$ 0,75 (acc. R$ 85,29) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi3so24Ad6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "131a78fb-d40c-45e3-8cd4-74ceb06b6c50",
+                           "id": "17",
+                           "name": "37. Time Wipe — R$ 1,75 (acc. R$ 88,54) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7no2wDd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "43e9a88e-a333-455a-9012-d5d44056bd1f",
+                           "id": "18",
+                           "name": "44. Knights of the Black Rose — R$ 0,80 (acc. R$ 105,76) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxijip2oNd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "fd2af63f-29f3-4aa1-bfbd-29125b491879",
+                           "id": "19",
+                           "name": "45. Josu Vess, Lich Knight — R$ 1,75 (acc. R$ 107,51) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_tpGkDd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "fa3298a3-a17c-445c-9d4c-7c3f42b624dc",
+                           "id": "20",
+                           "name": "50. Arvad the Cursed — R$ 0,75 (acc. R$ 115,68) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_toWoBd6U"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "3ab5e854-fd63-4937-bce2-3de4a95f4543",
+                           "id": "21",
+                           "name": "65. Evolving Wilds — R$ 0,65 (acc. R$ 150,25) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxirkqWw1dw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "023cf151-4436-43aa-a812-a80fc9a065a7",
+                           "id": "22",
+                           "name": "83. An Offer You Can't Refuse — R$ 2,00 (acc. R$ 199,87) · Vault of Cards",
+                           "type": "url",
+                           "url": "https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuW_xvlpW0Ed5QAQLCT3w"
+                        }
+                     ],
+                     "date_added": "13441914452660497",
+                     "date_last_used": "0",
+                     "date_modified": "13441914452660497",
+                     "guid": "b26dc434-4e66-4230-b762-4a313a548eeb",
+                     "id": "6",
+                     "name": "Vault of Cards (16)",
+                     "type": "folder"
+                  },
+                  {
+                     "children": [
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "03a47970-2a71-4cde-a8ae-ab3be3083dc4",
+                           "id": "24",
+                           "name": "03. Valiant Knight — R$ 1,99 (acc. R$ 5,24) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflHAJ6TxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "818687a9-0191-403e-b5dd-0cb5d187fea6",
+                           "id": "25",
+                           "name": "05. Locthwain Lancer — R$ 1,99 (acc. R$ 7,98) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpPBZGbxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "7ad3a141-208a-47e3-9611-d95bfe4865ef",
+                           "id": "26",
+                           "name": "08. Corpse Knight — R$ 3,99 (acc. R$ 13,70) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflDB5yUxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "163e3ae6-cf08-4941-9647-132386feda90",
+                           "id": "27",
+                           "name": "10. Worthy Knight — R$ 1,99 (acc. R$ 16,94) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflCBp-VxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "6890a715-b414-4a7e-adba-2291b3b56180",
+                           "id": "28",
+                           "name": "11. Murderous Rider — R$ 1,99 (acc. R$ 18,93) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflCBpqWxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "b74d4ffd-1f0f-4c86-94aa-a49fd1601d1e",
+                           "id": "29",
+                           "name": "12. Midnight Reaper — R$ 1,88 (acc. R$ 20,81) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflGDpuUxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "23e4b511-3825-4ae1-ba65-6fa8f4d06beb",
+                           "id": "30",
+                           "name": "13. Path of Ancestry — R$ 0,99 (acc. R$ 21,80) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhFA5mUxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "18b03cef-058a-4962-895c-335d43eb6870",
+                           "id": "31",
+                           "name": "14. The Circle of Loyalty — R$ 2,49 (acc. R$ 24,29) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflDD52QxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "07407ad7-05cb-4bb9-84f2-120498ee0667",
+                           "id": "32",
+                           "name": "18. Ethersworn Adjudicator — R$ 1,89 (acc. R$ 42,18) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf1BD56ixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "4895767d-6448-44aa-b72a-bc193162a743",
+                           "id": "33",
+                           "name": "19. Vona, Butcher of Magan — R$ 1,99 (acc. R$ 44,17) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhEAJ2axxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "34893291-98a1-4c55-bf31-6b511335b6a1",
+                           "id": "34",
+                           "name": "20. Shineshadow Snarl — R$ 2,19 (acc. R$ 46,36) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflOBJGaxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "198f225f-c4be-466a-8d48-fa98b02949ae",
+                           "id": "35",
+                           "name": "23. Path to Exile — R$ 7,89 (acc. R$ 66,75) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf1BDp2ixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "0cbd2fdc-6187-4e49-bbb7-f07cedc9c0e1",
+                           "id": "36",
+                           "name": "24. Westfold Rider — R$ 1,99 (acc. R$ 68,74) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpOBp2QxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "efb20777-5ac7-4806-a23c-9089f4999b85",
+                           "id": "37",
+                           "name": "25. Port Town — R$ 1,68 (acc. R$ 70,42) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9CA52TxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "ad258aa4-8b9c-476b-83e4-f0618ee75445",
+                           "id": "38",
+                           "name": "26. Breathless Knight — R$ 0,99 (acc. R$ 71,41) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpHB5-QxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "6d4b000b-d6ec-4c79-bf6c-e434242536a8",
+                           "id": "39",
+                           "name": "30. Promise of Loyalty — R$ 1,99 (acc. R$ 77,80) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflOAJ2RxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "a4a96580-378a-4c76-a3ef-de38a0dba00e",
+                           "id": "40",
+                           "name": "34. Myriad Landscape — R$ 1,99 (acc. R$ 84,54) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9HBJ-VxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "54ae1451-92d3-4af0-95ff-6e44c56fa239",
+                           "id": "41",
+                           "name": "40. Prairie Stream — R$ 1,99 (acc. R$ 93,03) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9FApGRxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "68153dd1-f6c9-4fab-b6a8-3003882b0975",
+                           "id": "42",
+                           "name": "42. Sigiled Sword of Valeron — R$ 1,99 (acc. R$ 97,02) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflHApCbxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "cf1a17d6-19bf-40cb-b024-0213479bb884",
+                           "id": "43",
+                           "name": "43. Fellwar Stone — R$ 7,94 (acc. R$ 104,96) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf1GAJmWxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "ef75f1bc-fc0f-48d3-84d6-fd3cfef22bc3",
+                           "id": "44",
+                           "name": "49. Sunken Hollow — R$ 2,67 (acc. R$ 114,93) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9FApGWxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "44a8decf-3772-4e4f-a7dc-c81ee4849112",
+                           "id": "45",
+                           "name": "51. Benalish Marshal — R$ 2,49 (acc. R$ 118,17) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhOBp-RxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "59d41911-8869-4552-88b3-f35453c37f60",
+                           "id": "46",
+                           "name": "52. Thistledown Liege — R$ 1,99 (acc. R$ 120,16) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf5ED5Cixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "d76daed8-9026-40e8-8e8a-935fd56ae04e",
+                           "id": "47",
+                           "name": "55. Arcane Sanctum — R$ 1,99 (acc. R$ 123,90) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf5HBZ6ixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "b2c62088-2c6e-455a-99f9-f9063bae7037",
+                           "id": "48",
+                           "name": "57. Liliana's Standard Bearer — R$ 1,99 (acc. R$ 126,64) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflBDpuVxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "f93eebe7-8302-4f0f-9976-c1750668fb50",
+                           "id": "49",
+                           "name": "58. Terramorphic Expanse — R$ 2,59 (acc. R$ 129,23) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVftCAZyVxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "63c33085-8b23-4f9f-9053-396f84815ed0",
+                           "id": "50",
+                           "name": "59. Fell the Mighty — R$ 1,99 (acc. R$ 131,22) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9HBJGaxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "1e010298-ff79-48f5-85ff-ff238d78ed61",
+                           "id": "51",
+                           "name": "61. Pull from Tomorrow — R$ 1,99 (acc. R$ 133,96) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhHAZCSxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "c0f0c0d6-c71c-478a-8be5-553236a47b2c",
+                           "id": "52",
+                           "name": "63. Swords to Plowshares — R$ 11,89 (acc. R$ 146,60) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhDAp-ixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "b8b1e6da-81e7-46fd-89db-8f3d8fb880c4",
+                           "id": "53",
+                           "name": "66. Maul of the Skyclaves — R$ 1,99 (acc. R$ 152,24) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflABJ6axxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "5eebc3e4-20ff-471b-96bb-dc7b77bd595e",
+                           "id": "54",
+                           "name": "67. Temple of the False God — R$ 0,99 (acc. R$ 153,23) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpBDp-ixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "270f5541-3230-4703-9424-4d47ca9d01bb",
+                           "id": "55",
+                           "name": "69. Commander's Sphere — R$ 0,99 (acc. R$ 154,87) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9HBJ-axxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "736fcc03-2bbb-4828-acb1-661301a819e6",
+                           "id": "56",
+                           "name": "70. Exotic Orchard — R$ 1,99 (acc. R$ 156,86) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf1PB5uixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "71a008db-0fd4-4e66-8386-1d4797572380",
+                           "id": "57",
+                           "name": "74. Arcane Signet — R$ 6,99 (acc. R$ 177,85) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfRFB5GTxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "4b66983d-7116-4863-893f-feb0656fb9ad",
+                           "id": "58",
+                           "name": "76. Command Tower — R$ 4,99 (acc. R$ 188,84) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfRFB5GRxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "44f8daa2-a974-4576-8bf0-ebcf224fb5f9",
+                           "id": "59",
+                           "name": "77. Path of the Enigma — R$ 1,99 (acc. R$ 190,83) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpPBZGaxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "f28c0b05-0c98-4f3c-9a94-e037d5b56b25",
+                           "id": "60",
+                           "name": "78. Ichor Elixir — R$ 1,99 (acc. R$ 192,82) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpPBZGTxxE"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "50a8353e-4401-4a81-8a0c-31df875717d0",
+                           "id": "61",
+                           "name": "81. Wayfarer's Bauble — R$ 1,99 (acc. R$ 195,81) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpHAZuixw"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "5da5fb46-a8a6-49fa-9cf6-a0e21562137d",
+                           "id": "62",
+                           "name": "82. Azorius Signet — R$ 2,06 (acc. R$ 197,87) · UG CardShop",
+                           "type": "url",
+                           "url": "https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhAB5mixw"
+                        }
+                     ],
+                     "date_added": "13441914452660497",
+                     "date_last_used": "0",
+                     "date_modified": "13441914452660497",
+                     "guid": "b7c50894-8d4d-4a09-9391-4d5bd43fb0e8",
+                     "id": "23",
+                     "name": "UG CardShop (39)",
+                     "type": "folder"
+                  },
+                  {
+                     "children": [
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "1888924d-e02b-468f-a468-4b2db58617c9",
+                           "id": "64",
+                           "name": "07. Smitten Swordmaster — R$ 0,48 (acc. R$ 9,71) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_4jsPPalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "de4d3995-2428-46b2-9ee5-772c22308bb8",
+                           "id": "65",
+                           "name": "15. Unbreakable Formation — R$ 9,00 (acc. R$ 33,29) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_-j8XPalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "06e5b51b-b453-4ca8-833b-c466008514f1",
+                           "id": "66",
+                           "name": "16. Foulmire Knight — R$ 1,00 (acc. R$ 34,29) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_4jsPAalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "8c69d9ce-eec5-497f-9b09-418328c9467f",
+                           "id": "67",
+                           "name": "21. Bojuka Bog — R$ 11,50 (acc. R$ 57,86) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8v-g8T3ag"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "bfe4c159-7091-4ea6-85ae-546306b2a58c",
+                           "id": "68",
+                           "name": "22. Despark — R$ 1,00 (acc. R$ 58,86) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8__gsLPalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "c2dfb554-c61a-4582-9943-c42a5f025b9c",
+                           "id": "69",
+                           "name": "29. Choked Estuary — R$ 2,50 (acc. R$ 75,81) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8n5gsLFalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "1bf34b73-4dac-4c93-8397-50c592b1d6e2",
+                           "id": "70",
+                           "name": "31. Return to Dust — R$ 1,00 (acc. R$ 78,80) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8n_j8P3ag"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "2bc7cc34-c282-4537-8647-a0db4d9c773d",
+                           "id": "71",
+                           "name": "33. Temple of Enlightenment — R$ 1,50 (acc. R$ 82,55) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j0hMfCalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "992013bb-9abe-4df5-8ecd-a0fb84cc52cf",
+                           "id": "72",
+                           "name": "36. Temple of Silence — R$ 1,50 (acc. R$ 86,79) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7gcDBalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "3e4ece4e-aff3-4a12-a127-adfe59adfad3",
+                           "id": "73",
+                           "name": "38. Forsworn Paladin — R$ 1,50 (acc. R$ 90,04) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8z8gc_Oalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "0f39d95e-7be4-41c9-b6d3-8725bd3b95c8",
+                           "id": "74",
+                           "name": "39. Read the Bones — R$ 1,00 (acc. R$ 91,04) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7gcbHalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "b176f664-3a08-4148-acb5-05947da8583c",
+                           "id": "75",
+                           "name": "41. Syr Vondam, Sunstar Exemplar — R$ 2,00 (acc. R$ 95,03) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw830gc7Ealg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "1227e6ed-d4fa-47f0-9f08-bd5e78d42171",
+                           "id": "76",
+                           "name": "46. Orzhov Signet — R$ 2,50 (acc. R$ 110,01) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw870jsD3ag"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "6a2d6b22-c406-4fb8-b653-1fcd29c63c94",
+                           "id": "77",
+                           "name": "47. Painful Truths — R$ 0,50 (acc. R$ 110,51) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8n-gsHFalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "9d5571f0-c4ba-4b0d-9a40-5d22ba7588cd",
+                           "id": "78",
+                           "name": "48. Temple of Deceit — R$ 1,75 (acc. R$ 112,26) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7gcDDalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "11acb4e1-f121-49e7-bc6f-4cd34ee1cbb1",
+                           "id": "79",
+                           "name": "53. Blacklance Paragon — R$ 0,75 (acc. R$ 120,91) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_5hcXBalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "f6344994-f34b-4d28-8eef-49d97472c143",
+                           "id": "80",
+                           "name": "54. Kwende, Pride of Femeref — R$ 1,00 (acc. R$ 121,91) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw871h8_Ealg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "4e01fd0d-fdc5-433e-bc1d-14dbb41bcc64",
+                           "id": "81",
+                           "name": "56. Thriving Heath — R$ 0,75 (acc. R$ 124,65) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_6jsbDalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "84ae18dd-c958-4a4d-aa7c-baa5191d833d",
+                           "id": "82",
+                           "name": "60. Thriving Moor — R$ 0,75 (acc. R$ 131,97) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_6jsbGalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "0275668a-f821-4021-87d5-c51d271ca084",
+                           "id": "83",
+                           "name": "62. Thriving Isle — R$ 0,75 (acc. R$ 134,71) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_6jsbCalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "0a65660c-8d6f-45b9-9195-e068d6891110",
+                           "id": "84",
+                           "name": "64. Mind Stone — R$ 3,00 (acc. R$ 149,60) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8v8gcLAalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "8752f14e-85f0-4392-9d74-c95c9d6c9f4e",
+                           "id": "85",
+                           "name": "68. Crib Swap — R$ 0,65 (acc. R$ 153,88) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7h8D3ag"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "a11d2a5e-5377-4467-884f-02602e85f7c2",
+                           "id": "86",
+                           "name": "71. Invasion of New Capenna — R$ 1,00 (acc. R$ 157,86) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8z0g8HOalg"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "4b138df3-6efd-4b5b-be03-6233c355ff77",
+                           "id": "87",
+                           "name": "72. Plains — R$ 1,00 (acc. R$ 165,86) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7h_f3"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "fe75d182-70c4-4133-9f0d-578cc80d0d18",
+                           "id": "88",
+                           "name": "79. Negate — R$ 0,50 (acc. R$ 193,32) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j5j873ag"
+                        },
+                        {
+                           "date_added": "13441914452660497",
+                           "date_last_used": "0",
+                           "guid": "36a9c734-f813-421b-906f-ed18b9c80fb8",
+                           "id": "89",
+                           "name": "80. Contaminated Landscape — R$ 0,50 (acc. R$ 193,82) · DayTradeMagic",
+                           "type": "url",
+                           "url": "https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw834hs_Palg"
+                        }
+                     ],
+                     "date_added": "13441914452660497",
+                     "date_last_used": "0",
+                     "date_modified": "13441914452660497",
+                     "guid": "c83fbfce-9d6a-4f65-b846-9b4f6e8b94df",
+                     "id": "63",
+                     "name": "DayTradeMagic (26)",
+                     "type": "folder"
+                  }
+               ],
+               "date_added": "13441914452660497",
+               "date_last_used": "0",
+               "date_modified": "13441914452660497",
+               "guid": "038d8ae7-9cc5-41f8-974a-b7a3ced3f353",
+               "id": "5",
+               "name": "MTG Sidar — deck R$ 200 (precon + upgrades)",
+               "type": "folder"
+            }
+         ],
+         "date_added": "13441914452660497",
+         "date_last_used": "0",
+         "date_modified": "13441914452660497",
+         "guid": "9bf09544-9240-4b16-a4a2-a100b67b2690",
+         "id": "1",
+         "name": "Marcadores",
+         "type": "folder"
+      },
+      "other": {
+         "children": [],
+         "date_added": "13441914452660497",
+         "date_last_used": "0",
+         "date_modified": "13441914452660497",
+         "guid": "3a14e84e-5e47-47ae-80ad-bdd3d96034ea",
+         "id": "2",
+         "name": "Outros favoritos",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [],
+         "date_added": "13441914452660497",
+         "date_last_used": "0",
+         "date_modified": "13441914452660497",
+         "guid": "b41bcf8d-ce37-45da-a1b2-f2984971e0df",
+         "id": "3",
+         "name": "Dispositivos móveis",
+         "type": "folder"
+      },
+      "trash": {
+         "children": [],
+         "date_added": "13441914452660497",
+         "date_last_used": "0",
+         "date_modified": "13441914452660497",
+         "guid": "3bec34c3-d135-4d4c-9416-5269f44e7005",
+         "id": "4",
+         "name": "Lixeira",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

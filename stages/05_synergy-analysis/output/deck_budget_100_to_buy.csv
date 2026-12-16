@@ -1,0 +1,67 @@
+rank,source,name,copies,type,synergy,best_price,paid,accumulated_price,best_store,best_url,cmc,mana_cost,color_identity,produced_mana,type_line
+1,EDHREC pick,"Haakon, Stromgald Scourge",1,Creature,0.7935781264925386,2.0,2.0,2.0,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxijsomQ1dw,3.0,{1}{B}{B},B,,Legendary Creature — Zombie Knight
+2,EDHREC pick,Marshal of Zhalfir,1,Creature,0.6992354284743716,1.25,1.25,3.25,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi3so2UDd6U,2.0,{W}{U},UW,,Creature — Human Knight
+3,EDHREC pick,Valiant Knight,1,Creature,0.6827166851373975,1.99,1.99,5.24,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflHAJ6TxxE,4.0,{3}{W},W,,Creature — Human Knight
+4,EDHREC pick,Wintermoor Commander,1,Creature,0.6369870111990255,0.75,0.75,5.99,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7gqWgBd6U,2.0,{W}{B},BW,,Creature — Human Knight
+5,EDHREC pick,Locthwain Lancer,1,Creature,0.5799648874129049,1.99,1.99,7.98,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpPBZGbxxE,5.0,{4}{B},B,,Creature — Human Knight
+6,EDHREC pick,Acclaimed Contender,1,Creature,0.5618350679997316,1.25,1.25,9.23,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7homkNd6U,3.0,{2}{W},W,,Creature — Human Knight
+7,EDHREC pick,Smitten Swordmaster,1,Creature,0.5603527712984043,0.48,0.48,9.71,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_4jsPPalg,2.0,{1}{B} // {B},B,,Creature — Human Knight // Sorcery — Adventure
+8,EDHREC pick,"Aryel, Knight of Windgrace",1,Creature,0.49509112901170454,1.25,1.25,10.96,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_toWoAd6U,4.0,{2}{W}{B},BW,,Legendary Creature — Human Knight
+9,EDHREC pick,Worthy Knight,1,Creature,0.45972621867344715,1.99,1.99,12.95,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflCBp-VxxE,2.0,{1}{W},W,,Creature — Human Knight
+10,EDHREC pick,Murderous Rider,1,Creature,0.458007404282643,1.99,1.99,14.94,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflCBpqWxxE,3.0,{1}{B}{B} // {1}{B}{B},B,,Creature — Zombie Knight // Instant — Adventure
+11,EDHREC pick,Midnight Reaper,1,Creature,0.4442902798047627,1.88,1.88,16.82,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflGDpuUxxE,3.0,{2}{B},B,,Creature — Zombie Knight
+12,EDHREC pick,Path of Ancestry,1,Land,0.43174305522572015,0.99,0.99,17.81,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhFA5mUxxE,0.0,,,BGRUW,Land
+13,EDHREC pick,The Circle of Loyalty,1,Artifact,0.4198334833012978,2.49,2.49,20.3,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflDD52QxxE,6.0,{4}{W}{W},W,,Legendary Artifact
+14,EDHREC pick,Foulmire Knight,1,Creature,0.3925449433560701,1.0,1.0,21.3,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_4jsPAalg,1.0,{B} // {2}{B},B,,Creature — Zombie Knight // Instant — Adventure
+15,EDHREC pick,Ethersworn Adjudicator,1,Creature,0.3433648265088928,1.89,1.89,23.19,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf1BD56ixw,5.0,{4}{U},BUW,,Artifact Creature — Vedalken Knight
+16,EDHREC pick,"Vona, Butcher of Magan",1,Creature,0.2948078870796691,1.99,1.99,25.18,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhEAJ2axxE,5.0,{3}{W}{B},BW,,Legendary Creature — Vampire Knight
+17,EDHREC pick,Shineshadow Snarl,1,Land,0.2856530768421859,2.19,2.19,27.37,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflOBJGaxxE,0.0,,BW,BW,Land
+18,EDHREC pick,Despark,1,Instant,0.2803098144970446,1.0,1.0,28.37,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8__gsLPalg,2.0,{W}{B},BW,,Instant
+19,EDHREC pick,Westfold Rider,1,Creature,0.24818034518694007,1.99,1.99,30.36,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpOBp2QxxE,2.0,{1}{W},W,,Creature — Human Knight
+20,EDHREC pick,Port Town,1,Land,0.24366583353195434,1.68,1.68,32.04,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9CA52TxxE,0.0,,UW,UW,Land
+21,EDHREC pick,Breathless Knight,1,Creature,0.23994045913909048,0.99,0.99,33.03,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpHB5-QxxE,3.0,{1}{W}{B},BW,,Creature — Spirit Knight
+22,EDHREC pick,Order of Midnight,1,Creature,0.23803102248227334,0.65,0.65,33.68,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7gqWkMd6U,2.0,{1}{B} // {1}{B},B,,Creature — Human Knight // Sorcery — Adventure
+23,EDHREC pick,Dauntless Bodyguard,1,Creature,0.2137202647609202,1.25,1.25,34.93,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_toGoAd6U,1.0,{W},W,,Creature — Human Knight
+24,EDHREC pick,Choked Estuary,1,Land,0.21131854447879062,2.5,2.5,37.43,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8n5gsLFalg,0.0,,BU,BU,Land
+25,EDHREC pick,Promise of Loyalty,1,Sorcery,0.2036556086119229,1.99,1.99,39.42,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflOAJ2RxxE,5.0,{4}{W},W,,Sorcery
+26,EDHREC pick,Return to Dust,1,Instant,0.20001458529665472,1.0,1.0,40.42,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8n_j8P3ag,4.0,{2}{W}{W},W,,Instant
+27,EDHREC pick,Silverblade Paladin,1,Creature,0.19886167016556863,2.25,2.25,42.67,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxinhoGkNd6U,3.0,{1}{W}{W},W,,Creature — Human Knight
+28,EDHREC pick,Temple of Enlightenment,1,Land,0.1926183774629627,1.5,1.5,44.17,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j0hMfCalg,0.0,,UW,UW,Land
+29,EDHREC pick,Myriad Landscape,1,Land,0.18895740858248666,1.99,1.99,46.16,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9HBJ-VxxE,0.0,,,C,Land
+30,EDHREC pick,Xerex Strobe-Knight,1,Creature,0.18455885502842304,0.75,0.75,46.91,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi3so24Ad6U,3.0,{2}{U},U,,Creature — Human Knight
+31,EDHREC pick,Temple of Silence,1,Land,0.18448305759258163,1.5,1.5,48.41,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7gcDBalg,0.0,,BW,BW,Land
+32,EDHREC pick,Time Wipe,1,Sorcery,0.18339742811513293,1.75,1.75,50.16,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi7no2wDd6U,5.0,{2}{W}{W}{U},UW,,Sorcery
+33,EDHREC pick,Forsworn Paladin,1,Creature,0.1760085885832481,1.5,1.5,51.66,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8z8gc_Oalg,1.0,{B},B,,Creature — Human Knight
+34,EDHREC pick,Read the Bones,1,Sorcery,0.17297004058592746,1.0,1.0,52.66,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7gcbHalg,3.0,{2}{B},B,,Sorcery
+35,EDHREC pick,Prairie Stream,1,Land,0.17277747644516905,1.99,1.99,54.65,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9FApGRxxE,0.0,,UW,UW,Land — Plains Island
+36,EDHREC pick,"Syr Vondam, Sunstar Exemplar",1,Creature,0.17169313965527336,2.0,2.0,56.65,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw830gc7Ealg,2.0,{W}{B},BW,,Legendary Creature — Human Knight
+37,EDHREC pick,Sigiled Sword of Valeron,1,Artifact,0.16967293431448077,1.99,1.99,58.64,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflHApCbxxE,3.0,{3},,,Artifact — Equipment
+38,EDHREC pick,Knights of the Black Rose,1,Creature,0.16897526731638957,0.8,0.8,59.44,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxijip2oNd6U,5.0,{3}{W}{B},BW,,Creature — Human Knight
+39,EDHREC pick,"Josu Vess, Lich Knight",1,Creature,0.15938266539932694,1.75,1.75,61.19,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_tpGkDd6U,4.0,{2}{B}{B},B,,Legendary Creature — Zombie Knight
+40,EDHREC pick,Orzhov Signet,1,Artifact,0.15731253605491957,2.5,2.5,63.69,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw870jsD3ag,2.0,{2},BW,BW,Artifact
+41,EDHREC pick,Painful Truths,1,Sorcery,0.1552701310053126,0.5,0.5,64.19,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8n-gsHFalg,3.0,{2}{B},B,,Sorcery
+42,EDHREC pick,Temple of Deceit,1,Land,0.15473565907914436,1.75,1.75,65.94,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7gcDDalg,0.0,,BU,BU,Land
+43,EDHREC pick,Arvad the Cursed,1,Creature,0.14771970544177757,0.75,0.75,66.69,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxi_toWoBd6U,5.0,{3}{W}{B},BW,,Legendary Creature — Vampire Knight
+44,EDHREC pick,Benalish Marshal,1,Creature,0.1434577977951372,2.49,2.49,69.18,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhOBp-RxxE,3.0,{W}{W}{W},W,,Creature — Human Knight
+45,EDHREC pick,Thistledown Liege,1,Creature,0.13390036606799474,1.99,1.99,71.17,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf5ED5Cixw,4.0,{1}{W/U}{W/U}{W/U},UW,,Creature — Kithkin Knight
+46,EDHREC pick,Blacklance Paragon,1,Creature,0.131827722087679,0.75,0.75,71.92,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_5hcXBalg,2.0,{1}{B},B,,Creature — Human Knight
+47,EDHREC pick,"Kwende, Pride of Femeref",1,Creature,0.130455457808503,1.0,1.0,72.92,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw871h8_Ealg,4.0,{3}{W},W,,Legendary Creature — Human Knight
+48,EDHREC pick,Arcane Sanctum,1,Land,0.12934177732756913,1.99,1.99,74.91,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf5HBZ6ixw,0.0,,BUW,BUW,Land
+49,EDHREC pick,Thriving Heath,1,Land,0.1285307995898675,0.75,0.75,75.66,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_6jsbDalg,0.0,,W,BGRUW,Land
+50,EDHREC pick,Liliana's Standard Bearer,1,Creature,0.1278738282423284,1.99,1.99,77.65,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflBDpuVxxE,3.0,{2}{B},B,,Creature — Zombie Knight
+51,EDHREC pick,Fell the Mighty,1,Sorcery,0.1228780185415571,1.99,1.99,79.64,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf9HBJGaxxE,5.0,{4}{W},W,,Sorcery
+52,EDHREC pick,Thriving Moor,1,Land,0.12017348525201417,0.75,0.75,80.39,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_6jsbGalg,0.0,,B,BGRUW,Land
+53,EDHREC pick,Pull from Tomorrow,1,Instant,0.11099034324576978,1.99,1.99,82.38,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhHAZCSxxE,2.0,{X}{U}{U},U,,Instant
+54,EDHREC pick,Thriving Isle,1,Land,0.11059333706163074,0.75,0.75,83.13,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8_6jsbCalg,0.0,,U,BGRUW,Land
+55,EDHREC pick,Evolving Wilds,1,Land,0.09598670326690131,0.65,0.65,83.78,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuWxirkqWw1dw,0.0,,,,Land
+56,EDHREC pick,Maul of the Skyclaves,1,Artifact,0.08378577662122086,1.99,1.99,85.77,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVflABJ6axxE,3.0,{2}{W},W,,Artifact — Equipment
+57,EDHREC pick,Temple of the False God,1,Land,0.08044653616004423,0.99,0.99,86.76,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpBDp-ixw,0.0,,,C,Land
+58,EDHREC pick,Crib Swap,1,Instant,0.07804500577733772,0.65,0.65,87.41,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j7h8D3ag,3.0,{2}{W},W,,Kindred Instant — Shapeshifter
+59,EDHREC pick,Exotic Orchard,1,Land,0.06441674197786806,1.99,1.99,89.4,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVf1PB5uixw,0.0,,,BGRUW,Land
+60,EDHREC pick,Invasion of New Capenna,1,Battle,0.05891645322915908,1.0,1.0,90.4,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8z0g8HOalg,2.0,{W}{B},BW,,Battle — Siege // Artifact — Equipment
+61,EDHREC pick,Vanquish the Horde,1,Sorcery,0.04693729337583613,2.5,2.5,92.9,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8z9g8fFalg,8.0,{6}{W}{W},W,,Sorcery
+62,EDHREC pick,Negate,1,Instant,-0.0083586242354865,0.5,0.5,93.4,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw8j5j873ag,2.0,{1}{U},U,,Instant
+63,EDHREC pick,Contaminated Landscape,1,Land,-0.01109525359041845,0.5,0.5,93.9,DayTradeMagic,https://www.daytrademagic.com.br/?view=ecom/item&refid=CpKNmhwpHP6Lw834hs_Palg,0.0,,BUW,C,Land
+64,EDHREC pick,Wayfarer's Bauble,1,Artifact,-0.015474986682307526,1.99,1.99,95.89,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfpHAZuixw,1.0,{1},,,Artifact
+65,EDHREC pick,Azorius Signet,1,Artifact,-0.041803437004155425,2.06,2.06,97.95,UG CardShop,https://www.ugcardshop.com.br/?view=ecom/item&refid=Se-saHJb9OwZVfhAB5mixw,2.0,{2},UW,UW,Artifact
+66,EDHREC pick,An Offer You Can't Refuse,1,Instant,-0.14483525674240172,2.0,2.0,99.95,Vault of Cards,https://www.vaultofcards.com.br/?view=ecom/item&refid=t4z1zDGRqHuW_xvlpW0Ed5QAQLCT3w,1.0,{U},U,BGRUW,Instant

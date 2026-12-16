@@ -1,0 +1,11 @@
+{
+  "name": "Sidar Jabari of Zhalfir",
+  "mana_cost": "{1}{W}{U}{B}",
+  "cmc": 4.0,
+  "color_identity": [
+    "B",
+    "U",
+    "W"
+  ],
+  "type_line": "Legendary Creature \u2014 Human Knight"
+}
