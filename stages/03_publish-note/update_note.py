@@ -1,4 +1,4 @@
-"""Build the Obsidian comparison table from the three shop result files.
+"""Build the Obsidian comparison table from Stage 01's shop results.
 
 Run from the workspace root with:
     uv run stages/03_publish-note/update_note.py
@@ -15,9 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 VAULT = Path("/home/lucas/GoogleDrive/Obsidian")
 SOURCE_NOTE = VAULT / "_Archive/Daily/26-06-07.md"
 NOTE = VAULT / "0 Journal/Media/Baralhos Knights.md"
-DAYTRADE = ROOT / "stages/01_batch-search/output/daytrade_results.json"
-DAYTRADE_PT = ROOT / "stages/02_daytrade-fallback/output/daytrade_fallback_results.json"
-OTHER_STORES = ROOT / "stages/01_batch-search/output/market_search_results.json"
+RESULTS = ROOT / "stages/01_batch-search/output/market_search_results.json"
 STORE_KEYS = ("daytrade", "ugcardshop", "vault")
 LABELS = {"daytrade": "DayTradeMagic", "ugcardshop": "UG CardShop", "vault": "Vault of Cards"}
 
@@ -69,10 +67,7 @@ def main() -> None:
         name = " ".join(part.capitalize() for part in slug.replace(":", " ").split("-"))
         cards.append({"name": name, "source": url})
 
-    daytrade_rows = json.loads(DAYTRADE.read_text(encoding="utf-8"))
-    daytrade = {row["source"]: row for row in daytrade_rows}
-    daytrade_pt = json.loads(DAYTRADE_PT.read_text(encoding="utf-8")) if DAYTRADE_PT.exists() else {}
-    other = json.loads(OTHER_STORES.read_text(encoding="utf-8"))
+    results = json.loads(RESULTS.read_text(encoding="utf-8"))
 
     store_summaries: dict[str, dict] = {key: {} for key in STORE_KEYS}
     combined_prices: list[Decimal] = []
@@ -83,35 +78,8 @@ def main() -> None:
     for card in cards:
         key = card_slug(card["source"])
         q = card["name"]
-        dt_row = daytrade.get(card["source"], {})
-        pt_row = daytrade_pt.get(card["source"], {})
-        dt_printings = [
-            {
-                "stock": e.get("stock", 0),
-                "price": e.get("price", ""),
-                "quality": e.get("quality", ""),
-            }
-            for e in dt_row.get("editions", [])
-        ]
-        if not dt_printings:
-            dt_printings = [
-                {"stock": p.get("stock", 0), "price": p.get("price", ""), "quality": p.get("quality", "")}
-                for p in pt_row.get("printings", [])
-            ]
-        dt_url = dt_row.get("url", "") or pt_row.get("url", "")
-        dt_result = {
-            "status": "in_stock" if any(int(e["stock"] or 0) > 0 and price_value(e["price"]) is not None for e in dt_printings)
-            else "out_of_stock" if dt_printings or pt_row.get("status") == "out_of_stock"
-            else pt_row.get("status") if pt_row.get("status") in {"blocked", "error"}
-            else "not_found",
-            "url": dt_url,
-            "printings": dt_printings,
-        }
-        data = {
-            "daytrade": summarize(dt_result),
-            "ugcardshop": summarize(other.get(card["source"], {}).get("stores", {}).get("ugcardshop", {})),
-            "vault": summarize(other.get(card["source"], {}).get("stores", {}).get("vault", {})),
-        }
+        stores = results.get(card["source"], {}).get("stores", {})
+        data = {store_key: summarize(stores.get(store_key, {})) for store_key in STORE_KEYS}
 
         all_prices = [data[k]["best"] for k in STORE_KEYS if data[k]["best"] is not None]
         if all_prices:

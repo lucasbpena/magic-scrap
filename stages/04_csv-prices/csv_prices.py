@@ -3,16 +3,10 @@
 Run from the workspace root with:
     uv run stages/04_csv-prices/csv_prices.py edh-sidar.csv
 
-Each shop is checkpointed after every card to `output/<csv-stem>.<store>.json`, so an
-interrupted run resumes safely (cards whose status is `error` or `blocked` are retried).
-Shops can be scraped in parallel by separate processes, one per `--stores` value, then
-merged with `--build-only`:
-
-    uv run stages/04_csv-prices/csv_prices.py edh-sidar.csv --stores daytrade &
-    uv run stages/04_csv-prices/csv_prices.py edh-sidar.csv --stores ugcardshop &
-    uv run stages/04_csv-prices/csv_prices.py edh-sidar.csv --stores vault &
-    wait
-    uv run stages/04_csv-prices/csv_prices.py edh-sidar.csv --build-only
+The shops are scraped at the same time, one thread and browser per shop with the shop's own rate limit
+(`STORES` in `_shared/scraper.py`), in English first and then in Portuguese. Each shop is checkpointed
+after every card to `output/<csv-stem>.<store>.json`, so an interrupted run resumes safely: cards that
+are `error` or `blocked`, or were not found before their Portuguese name was tried, are searched again.
 
 Card fields (type line, mana cost in Scryfall notation, oracle text, image URL...) come from the local
 card DB built by `_shared/scryfall.py`.
@@ -27,7 +21,6 @@ import csv
 import json
 import re
 import sys
-import time
 from pathlib import Path
 from typing import Any
 
@@ -35,13 +28,11 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from _shared import scryfall  # noqa: E402
-from _shared.scraper import STORES, search_store  # noqa: E402
+from _shared import pt_names, scryfall  # noqa: E402
+from _shared.scraper import STORES, front_face, needs_search, scrape_stores  # noqa: E402
 
 STAGE_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = STAGE_DIR / "output"
-RETRY_STATUSES = {"error", "blocked"}
-TIMEOUT_MS = 60000
 
 
 def parse_price(text: str) -> float | None:
@@ -50,11 +41,6 @@ def parse_price(text: str) -> float | None:
     if not match:
         return None
     return float(match.group(0).replace(".", "").replace(",", "."))
-
-
-def search_name(name: str) -> str:
-    """Shops list double-faced/split cards by their front face."""
-    return name.split(" // ", 1)[0].strip()
 
 
 def read_cards(path: Path) -> list[dict[str, str]]:
@@ -70,29 +56,33 @@ def card_key(card: dict[str, str]) -> str:
     return card.get("scryfall_url") or card.get("slug") or card["name"]
 
 
-def scrape_store(cards: list[dict[str, str]], csv_path: Path, store_key: str, headless: bool, delay: float) -> None:
-    from camoufox.sync_api import Camoufox
+def scrape(cards: list[dict[str, str]], csv_path: Path, store_keys: list[str], headless: bool, delay: float | None) -> bool:
+    """Search the cards on every shop in parallel. Returns False if a shop's thread died."""
+    looked_up = pt_names.lookup(c["name"] for c in cards if not c.get("name_pt"))
+    jobs_cards = [
+        {
+            "name": front_face(c["name"]),
+            "name_pt": front_face(c.get("name_pt") or looked_up.get(c["name"], "")),
+            "full_name": c["name"],
+            "key": card_key(c),
+        }
+        for c in cards
+    ]
+    caches: dict[str, dict[str, Any]] = {}
+    jobs: dict[str, list[dict[str, str]]] = {}
+    for key in store_keys:
+        path = cache_path(csv_path, key)
+        caches[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        jobs[key] = [c for c in jobs_cards if needs_search(caches[key].get(c["key"]), c["name"], c["name_pt"])]
+        print(f"[{STORES[key]['label']}] {len(jobs[key])} of {len(cards)} cards to search", flush=True)
 
-    out = cache_path(csv_path, store_key)
-    previous: dict[str, Any] = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {}
-    todo = [c for c in cards if previous.get(card_key(c), {}).get("status", "error") in RETRY_STATUSES]
-    print(f"[{store_key}] {len(todo)} of {len(cards)} cards to search", flush=True)
-    if not todo:
-        return
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    out.parent.mkdir(parents=True, exist_ok=True)
-    with Camoufox(headless=headless) as browser:
-        page = browser.new_page()
-        page.set_default_timeout(TIMEOUT_MS)
-        for index, card in enumerate(todo, start=1):
-            name = search_name(card["name"])
-            alt = search_name(card.get("name_pt") or "")
-            result = search_store(page, store_key, name, alt, TIMEOUT_MS)
-            result["name"] = card["name"]
-            previous[card_key(card)] = result
-            out.write_text(json.dumps(previous, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(f"[{store_key}] {index}/{len(todo)} {card['name']}: {result['status']}", flush=True)
-            time.sleep(delay)
+    def save(key: str, card: dict[str, str], result: dict[str, Any]) -> None:
+        caches[key][card["key"]] = {**result, "name": card["full_name"]}
+        cache_path(csv_path, key).write_text(json.dumps(caches[key], ensure_ascii=False, indent=2), encoding="utf-8")
+
+    return not scrape_stores(jobs, save, headless=headless, delay=delay)
 
 
 def summarize(result: dict[str, Any] | None) -> dict[str, Any]:
@@ -193,7 +183,7 @@ def main() -> int:
     parser.add_argument("--stores", nargs="+", choices=STORES, default=list(STORES), help="Shops to scrape (default: all)")
     parser.add_argument("--build-only", action="store_true", help="Skip scraping; merge existing caches into the CSV")
     parser.add_argument("--limit", type=int, default=0, help="Only process the first N cards (for testing)")
-    parser.add_argument("--delay", type=float, default=2.0, help="Seconds to wait between searches (default: 2)")
+    parser.add_argument("--delay", type=float, default=None, help="Seconds between searches on every shop (default: each shop's own rate limit)")
     parser.add_argument("--headed", action="store_true", help="Show the browser window")
     args = parser.parse_args()
 
@@ -205,13 +195,11 @@ def main() -> int:
     if args.limit:
         cards = cards[: args.limit]
 
-    if not args.build_only:
-        for key in args.stores:
-            scrape_store(cards, csv_path, key, headless=not args.headed, delay=args.delay)
+    ok = args.build_only or scrape(cards, csv_path, args.stores, headless=not args.headed, delay=args.delay)
 
     # Always merge every shop that has a cache, not just the ones scraped now.
     build_csv(cards, csv_path, list(STORES))
-    return 0
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

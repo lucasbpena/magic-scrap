@@ -6,25 +6,23 @@ import io
 import json
 import re
 import sys
-import time
 import unicodedata
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.parse import quote, urlparse
+from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 try:
-    from _shared import scryfall
+    from _shared import pt_names, scryfall
 except ImportError:  # run as a script: uv run _shared/edhrec.py
+    import pt_names  # type: ignore[no-redef]
     import scryfall  # type: ignore[no-redef]
 
 EDHREC_BASE = "https://edhrec.com"
 EDHREC_JSON_BASE = "https://json.edhrec.com/pages"
 SCRYFALL_COLLECTION_URL = scryfall.COLLECTION_URL
-SCRYFALL_SEARCH_URL = scryfall.SEARCH_URL
-PT_NAMES_PATH = Path(__file__).with_name("card_names_pt.json")
 USER_AGENT = scryfall.USER_AGENT
 
 CSV_FIELDS = (
@@ -265,21 +263,6 @@ def extract_cards(data: dict[str, Any], page_path: str, sections_filter: list[st
     }
 
 
-def _load_local_pt_lookup() -> dict[str, dict[str, str]]:
-    if not PT_NAMES_PATH.exists():
-        return {}
-    rows = json.loads(PT_NAMES_PATH.read_text(encoding="utf-8"))
-    lookup: dict[str, dict[str, str]] = {}
-    for row in rows:
-        en = (row.get("english") or "").strip().lower()
-        if en:
-            lookup[en] = {
-                "portuguese": row.get("portuguese", ""),
-                "source": row.get("source", ""),
-            }
-    return lookup
-
-
 def _scryfall_collection(names: list[str], timeout_sec: int) -> dict[str, dict[str, str]]:
     """Name (lowercase) -> {scryfall_url, oracle_id}, via the local card DB (`_shared/scryfall.py`).
 
@@ -299,39 +282,13 @@ def _scryfall_collection(names: list[str], timeout_sec: int) -> dict[str, dict[s
     return found
 
 
-def _scryfall_pt_names(oracle_ids: list[str], timeout_sec: int) -> dict[str, str]:
-    pt_by_oracle: dict[str, str] = {}
-    headers = {"Accept": "application/json", "User-Agent": USER_AGENT}
-    for i in range(0, len(oracle_ids), 15):
-        chunk = oracle_ids[i : i + 15]
-        query = "lang:pt (" + " or ".join(f"oracleid:{oid}" for oid in chunk) + ")"
-        url = f"{SCRYFALL_SEARCH_URL}?q={quote(query)}"
-        req = Request(url, headers=headers)
-        try:
-            with urlopen(req, timeout=timeout_sec) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            for card in data.get("data", []):
-                oid = card.get("oracle_id", "")
-                pt_name = card.get("printed_name") or ""
-                if not pt_name and card.get("card_faces"):
-                    pt_name = card["card_faces"][0].get("printed_name") or ""
-                if oid and pt_name and oid not in pt_by_oracle:
-                    pt_by_oracle[oid] = pt_name
-        except HTTPError as exc:
-            if exc.code != 404:
-                raise
-        if i + 15 < len(oracle_ids):
-            time.sleep(0.1)
-    return pt_by_oracle
-
-
 def enrich_cards_with_scryfall(cards: list[dict[str, Any]], timeout_sec: int = 20) -> None:
     """Populate `scryfall_url` and `name_pt` on cards using local cache + Scryfall API."""
-    local = _load_local_pt_lookup()
+    local = pt_names.load_table()
     missing_names: list[str] = []
 
     for card in cards:
-        hit = local.get(card["name"].strip().lower())
+        hit = local.get(scryfall.name_key(card["name"]))
         if hit:
             card["scryfall_url"] = card["scryfall_url"] or hit["source"]
             card["name_pt"] = card["name_pt"] or hit["portuguese"]
@@ -352,7 +309,7 @@ def enrich_cards_with_scryfall(cards: list[dict[str, Any]], timeout_sec: int = 2
                 oracle_ids.append(info["oracle_id"])
 
     if oracle_ids:
-        pt_by_oid = _scryfall_pt_names(list(dict.fromkeys(oracle_ids)), timeout_sec=timeout_sec)
+        pt_by_oid = pt_names.fetch_by_oracle_id(list(dict.fromkeys(oracle_ids)), timeout_sec=timeout_sec)
         for card in cards:
             if not card["name_pt"]:
                 info = scry.get(card["name"].strip().lower())

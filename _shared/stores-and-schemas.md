@@ -9,10 +9,16 @@ Defined in `STORES` inside `_shared/scraper.py`:
 - `ugcardshop`: UG CardShop (`https://www.ugcardshop.com.br/...`) — direct search URL template.
 - `vault`: Vault of Cards (`https://www.vaultofcards.com.br/...`) — direct search URL template.
 
+Every search goes through `scrape_stores()`: one thread and one browser per shop, so a slow or blocked shop never holds up the others. Each shop's `delay` in `STORES` is its rate limit, the seconds between two searches (DayTradeMagic 6, UG CardShop 2, Vault of Cards 2). To add a shop, add it to `STORES`.
+
+## Portuguese fallback
+
+On every shop, a card not found by its English name is searched by its Portuguese name. `_shared/pt_names.py` supplies it: `card_names_pt.json` first (hand-kept), then Scryfall's Portuguese printings. A saved `not_found` is searched again if the last query tried is not the card's final fallback.
+
 ## Ad-hoc single-card CLI
 
 Run from the workspace root:
-`uv run _shared/scraper.py "Card Name" --alternate-name "Nome PT" --headless --json`
+`uv run _shared/scraper.py "Card Name" --headless --json` (the Portuguese name is looked up; `--alternate-name "Nome PT"` overrides it)
 
 ## External Obsidian paths
 
@@ -21,10 +27,8 @@ Run from the workspace root:
 
 ## Artifact shapes
 
-- `market_search_results.json`: dict keyed by Scryfall URL -> `{query, source, stores: {ugcardshop, vault}}`.
-- `daytrade_results.json`: list of `{query, source, product, url, editions: [{edition, stock, price, language, quality, extras}]}`.
-- `daytrade_fallback_results.json`: dict keyed by Scryfall URL -> `search_store` result plus `{source, english, portuguese}`.
-- `card_names_pt.json`: list of `{source, english, portuguese}` (or `{query, portuguese}` for `batch_search.py`).
+- `market_search_results.json`: dict keyed by Scryfall URL -> `{query, source, stores: {daytrade, ugcardshop, vault}}`, each store holding a `search_store` result `{store, status, query, url, printings, error}`.
+- `card_names_pt.json`: list of `{query, english, portuguese, source}`; `portuguese` may be empty.
 
 ## Vivaldi bookmarks (`_shared/bookmarks.py`)
 
